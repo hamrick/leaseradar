@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-11-17T21:01:11.706Z",
+  "updatedAt": "2026-12-01T02:26:28.313Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -19,7 +19,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-11-17T07:54:30.000Z",
+      "statusDate": "2026-11-30T19:41:18.000Z",
       "scrapedAt": "2026-11-04T23:41:09.000Z"
     },
     {
@@ -38,7 +38,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-11-17T07:54:23.000Z",
+      "statusDate": "2026-11-30T19:42:13.000Z",
       "scrapedAt": "2026-11-04T23:41:43.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-17T04:35:09.000Z",
+      "statusDate": "2026-11-30T19:19:33.000Z",
       "scrapedAt": "2026-11-04T03:04:26.000Z"
     },
     {
@@ -76,7 +76,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-17T05:09:46.000Z",
+      "statusDate": "2026-11-30T19:50:41.000Z",
       "scrapedAt": "2026-11-03T23:22:43.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-17T05:25:07.000Z",
+      "statusDate": "2026-11-30T19:29:28.000Z",
       "scrapedAt": "2026-11-04T03:43:16.000Z"
     },
     {
@@ -114,7 +114,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-17T05:09:45.000Z",
+      "statusDate": "2026-11-30T19:50:22.000Z",
       "scrapedAt": "2026-11-03T23:22:59.000Z"
     },
     {
@@ -133,11 +133,11 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-17T05:25:07.000Z",
+      "statusDate": "2026-11-30T19:29:10.000Z",
       "scrapedAt": "2026-11-04T03:43:17.000Z"
     },
     {
-      "id": "0cea0977398d513881606f173c977734e0f20b0ea09611221fba1da0b6a41152",
+      "id": "ee525afc0aa6d7a22ee1946aca211cb8beb374313c7725c26ff0d301e78cea91",
       "make": "Jeep",
       "model": "Grand Cherokee",
       "trim": "Limited",
@@ -152,8 +152,8 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-11-17T07:03:39.000Z",
-      "scrapedAt": "2026-11-03T11:46:15.000Z"
+      "statusDate": "2026-11-30T19:47:26.000Z",
+      "scrapedAt": "2026-11-25T09:02:35.000Z"
     },
     {
       "id": "66acef588b03bcc72b07af2bbcd8e7aae09f1f26b73e8377189868473d908f7c",
@@ -171,7 +171,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "ford.com",
-      "statusDate": "2026-11-17T05:41:36.000Z",
+      "statusDate": "2026-11-30T05:26:32.000Z",
       "scrapedAt": "2026-11-14T06:42:19.000Z"
     }
   ]
