@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-01T02:26:28.313Z",
+  "updatedAt": "2026-12-02T02:53:03.740Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -19,7 +19,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-11-30T19:41:18.000Z",
+      "statusDate": "2026-12-01T22:13:30.000Z",
       "scrapedAt": "2026-11-04T23:41:09.000Z"
     },
     {
@@ -38,7 +38,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-11-30T19:42:13.000Z",
+      "statusDate": "2026-12-01T22:13:46.000Z",
       "scrapedAt": "2026-11-04T23:41:43.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-30T19:19:33.000Z",
+      "statusDate": "2026-12-01T21:20:34.000Z",
       "scrapedAt": "2026-11-04T03:04:26.000Z"
     },
     {
@@ -76,7 +76,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-30T19:50:41.000Z",
+      "statusDate": "2026-12-01T22:22:42.000Z",
       "scrapedAt": "2026-11-03T23:22:43.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-30T19:29:28.000Z",
+      "statusDate": "2026-12-01T21:34:57.000Z",
       "scrapedAt": "2026-11-04T03:43:16.000Z"
     },
     {
@@ -114,7 +114,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-30T19:50:22.000Z",
+      "statusDate": "2026-12-01T22:22:24.000Z",
       "scrapedAt": "2026-11-03T23:22:59.000Z"
     },
     {
@@ -133,27 +133,8 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-11-30T19:29:10.000Z",
+      "statusDate": "2026-12-01T21:34:59.000Z",
       "scrapedAt": "2026-11-04T03:43:17.000Z"
-    },
-    {
-      "id": "ee525afc0aa6d7a22ee1946aca211cb8beb374313c7725c26ff0d301e78cea91",
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "trim": "Limited",
-      "year": 2027,
-      "offerType": "lease",
-      "monthly": null,
-      "term": null,
-      "dueAtSigning": 4499,
-      "mileageLimit": "10000",
-      "validThrough": "11/30/2026",
-      "title": "",
-      "programName": "",
-      "sourceUrl": "",
-      "source": "jeep.com",
-      "statusDate": "2026-11-30T19:47:26.000Z",
-      "scrapedAt": "2026-11-25T09:02:35.000Z"
     },
     {
       "id": "66acef588b03bcc72b07af2bbcd8e7aae09f1f26b73e8377189868473d908f7c",
@@ -171,7 +152,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "ford.com",
-      "statusDate": "2026-11-30T05:26:32.000Z",
+      "statusDate": "2026-12-01T05:29:01.000Z",
       "scrapedAt": "2026-11-14T06:42:19.000Z"
     }
   ]
