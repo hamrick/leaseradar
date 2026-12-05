@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-05T07:57:44.295Z",
+  "updatedAt": "2026-12-05T20:38:08.473Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -19,7 +19,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-12-05T05:34:03.000Z",
+      "statusDate": "2026-12-05T17:30:26.000Z",
       "scrapedAt": "2026-11-04T23:41:09.000Z"
     },
     {
@@ -38,7 +38,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-05T06:40:44.000Z",
+      "statusDate": "2026-12-05T18:38:01.000Z",
       "scrapedAt": "2026-12-02T11:03:33.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-05T05:05:19.000Z",
+      "statusDate": "2026-12-05T17:02:19.000Z",
       "scrapedAt": "2026-12-02T10:25:21.000Z"
     },
     {
@@ -76,8 +76,27 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-05T05:05:12.000Z",
+      "statusDate": "2026-12-05T17:02:18.000Z",
       "scrapedAt": "2026-12-02T10:25:21.000Z"
+    },
+    {
+      "id": "f4fc125bf724103170261b1ea97df0d3821626a517a2d04a2d0b70969dfd60e7",
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "trim": "Calligraphy",
+      "year": 2026,
+      "offerType": "lease",
+      "monthly": null,
+      "term": null,
+      "dueAtSigning": 3999,
+      "mileageLimit": "10000",
+      "validThrough": "01/04/2027",
+      "title": "",
+      "programName": "",
+      "sourceUrl": "",
+      "source": "hyundaiusa.com",
+      "statusDate": "2026-12-05T17:16:13.000Z",
+      "scrapedAt": "2026-12-02T10:31:33.000Z"
     },
     {
       "id": "acb7d09940158e87e9ebb85720172116fc65ee260939541c5299f276996fae9b",
@@ -95,8 +114,46 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-05T04:21:57.000Z",
+      "statusDate": "2026-12-05T16:19:46.000Z",
       "scrapedAt": "2026-12-02T09:58:11.000Z"
+    },
+    {
+      "id": "5339074a5ba97265a539712d864582851cc96e46b4cfc811cb27542060fdaca6",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "trim": "Elevation",
+      "year": 2026,
+      "offerType": "lease",
+      "monthly": null,
+      "term": null,
+      "dueAtSigning": 6969,
+      "mileageLimit": "20000",
+      "validThrough": "01/04/2027",
+      "title": "",
+      "programName": "",
+      "sourceUrl": "",
+      "source": "gmc.com",
+      "statusDate": "2026-12-05T15:51:01.000Z",
+      "scrapedAt": "2026-12-02T09:43:03.000Z"
+    },
+    {
+      "id": "35c664dfd18e6b106e522f71c31a9894db646243144acac7dfc445edec5d3a50",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "trim": "Elevation",
+      "year": 2026,
+      "offerType": "lease",
+      "monthly": null,
+      "term": null,
+      "dueAtSigning": 5649,
+      "mileageLimit": "20000",
+      "validThrough": "01/04/2027",
+      "title": "",
+      "programName": "",
+      "sourceUrl": "",
+      "source": "gmc.com",
+      "statusDate": "2026-12-05T15:51:01.000Z",
+      "scrapedAt": "2026-12-04T03:50:10.000Z"
     }
   ]
 }
