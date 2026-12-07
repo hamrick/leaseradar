@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-06T20:39:41.490Z",
+  "updatedAt": "2026-12-07T08:27:38.448Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -19,7 +19,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-12-06T17:30:51.000Z",
+      "statusDate": "2026-12-07T05:33:48.000Z",
       "scrapedAt": "2026-11-04T23:41:09.000Z"
     },
     {
@@ -38,7 +38,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-06T18:45:21.000Z",
+      "statusDate": "2026-12-07T06:48:09.000Z",
       "scrapedAt": "2026-12-02T11:03:33.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-06T17:02:49.000Z",
+      "statusDate": "2026-12-07T05:05:32.000Z",
       "scrapedAt": "2026-12-02T10:25:21.000Z"
     },
     {
@@ -76,7 +76,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-06T17:02:49.000Z",
+      "statusDate": "2026-12-07T05:05:32.000Z",
       "scrapedAt": "2026-12-02T10:25:21.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-06T17:17:01.000Z",
+      "statusDate": "2026-12-07T05:17:47.000Z",
       "scrapedAt": "2026-12-02T10:31:33.000Z"
     },
     {
@@ -114,7 +114,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-06T16:22:00.000Z",
+      "statusDate": "2026-12-07T04:23:20.000Z",
       "scrapedAt": "2026-12-02T09:58:11.000Z"
     }
   ]
