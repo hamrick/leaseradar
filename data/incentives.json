@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-08T18:40:56.457Z",
+  "updatedAt": "2026-12-09T11:36:38.449Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -19,11 +19,11 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-12-08T06:17:21.000Z",
+      "statusDate": "2026-12-09T09:18:55.000Z",
       "scrapedAt": "2026-11-04T23:41:09.000Z"
     },
     {
-      "id": "2be767e8d98550e99de1c74d15fd5e434c309da30f466526924bb23b5558bc5f",
+      "id": "bb9c753ce19a459565a67decbfdc0140d1872926897997ac9a2bb6c85aff01df",
       "make": "Hyundai",
       "model": "Palisade",
       "trim": "Limited",
@@ -38,14 +38,14 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-07T18:45:47.000Z",
-      "scrapedAt": "2026-12-02T11:03:33.000Z"
+      "statusDate": "2026-12-09T08:41:30.000Z",
+      "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
-      "id": "da296528466e816cbe8f812d8360d910d64f9e3948015bf847d596dc7412d965",
+      "id": "494faefb4234e74c8f9aae8a474385cf725fb1e64a358145b25e3a14b3ad250d",
       "make": "Hyundai",
-      "model": "Santa Fe",
-      "trim": "Calligraphy",
+      "model": "Palisade",
+      "trim": "SEL",
       "year": 2026,
       "offerType": "lease",
       "monthly": null,
@@ -57,11 +57,11 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-07T23:08:28.000Z",
-      "scrapedAt": "2026-12-02T10:25:21.000Z"
+      "statusDate": "2026-12-09T08:41:30.000Z",
+      "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
-      "id": "a44f16235886bd1ce3524f976696851bc93190bd731f2e68d4fa1e74d5abdb58",
+      "id": "904b3f8c5108a72d51b1d283651ed2fdb10b68baabce6797cac15ec97bbb886d",
       "make": "Hyundai",
       "model": "Santa Fe",
       "trim": "Limited",
@@ -76,27 +76,8 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-07T23:08:29.000Z",
-      "scrapedAt": "2026-12-02T10:25:21.000Z"
-    },
-    {
-      "id": "f4fc125bf724103170261b1ea97df0d3821626a517a2d04a2d0b70969dfd60e7",
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "trim": "Calligraphy",
-      "year": 2026,
-      "offerType": "lease",
-      "monthly": null,
-      "term": null,
-      "dueAtSigning": 3999,
-      "mileageLimit": "10000",
-      "validThrough": "01/04/2027",
-      "title": "",
-      "programName": "",
-      "sourceUrl": "",
-      "source": "hyundaiusa.com",
-      "statusDate": "2026-12-07T23:15:59.000Z",
-      "scrapedAt": "2026-12-02T10:31:33.000Z"
+      "statusDate": "2026-12-09T09:12:42.000Z",
+      "scrapedAt": "2026-12-08T06:00:01.000Z"
     },
     {
       "id": "acb7d09940158e87e9ebb85720172116fc65ee260939541c5299f276996fae9b",
@@ -114,7 +95,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-08T04:53:23.000Z",
+      "statusDate": "2026-12-09T08:47:28.000Z",
       "scrapedAt": "2026-12-02T09:58:11.000Z"
     }
   ]
