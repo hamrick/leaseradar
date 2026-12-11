@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-10T22:59:29.547Z",
+  "updatedAt": "2026-12-11T15:18:43.692Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -19,7 +19,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-12-10T09:20:56.000Z",
+      "statusDate": "2026-12-11T09:40:06.000Z",
       "scrapedAt": "2026-11-04T23:41:09.000Z"
     },
     {
@@ -38,7 +38,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-10T08:45:44.000Z",
+      "statusDate": "2026-12-11T09:13:02.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-10T08:45:51.000Z",
+      "statusDate": "2026-12-11T09:13:25.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -76,8 +76,27 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-10T09:18:59.000Z",
+      "statusDate": "2026-12-11T09:38:21.000Z",
       "scrapedAt": "2026-12-08T06:00:01.000Z"
+    },
+    {
+      "id": "95ea5ef2b019b29d6a7ae25567d31826b35f9f28f810b440cdbeb15d8ef2a903",
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "trim": "Limited",
+      "year": 2026,
+      "offerType": "lease",
+      "monthly": null,
+      "term": null,
+      "dueAtSigning": 4499,
+      "mileageLimit": "10000",
+      "validThrough": "01/04/2027",
+      "title": "",
+      "programName": "",
+      "sourceUrl": "",
+      "source": "jeep.com",
+      "statusDate": "2026-12-11T09:15:35.000Z",
+      "scrapedAt": "2026-12-10T08:49:27.000Z"
     },
     {
       "id": "acb7d09940158e87e9ebb85720172116fc65ee260939541c5299f276996fae9b",
@@ -95,8 +114,27 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-10T08:49:28.000Z",
+      "statusDate": "2026-12-11T09:15:34.000Z",
       "scrapedAt": "2026-12-02T09:58:11.000Z"
+    },
+    {
+      "id": "35c664dfd18e6b106e522f71c31a9894db646243144acac7dfc445edec5d3a50",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "trim": "Elevation",
+      "year": 2026,
+      "offerType": "lease",
+      "monthly": null,
+      "term": null,
+      "dueAtSigning": 5649,
+      "mileageLimit": "20000",
+      "validThrough": "01/04/2027",
+      "title": "",
+      "programName": "",
+      "sourceUrl": "",
+      "source": "gmc.com",
+      "statusDate": "2026-12-11T00:08:22.000Z",
+      "scrapedAt": "2026-12-04T03:50:10.000Z"
     }
   ]
 }
