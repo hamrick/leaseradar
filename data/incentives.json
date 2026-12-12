@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-11T15:18:43.692Z",
+  "updatedAt": "2026-12-12T09:42:36.787Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -38,7 +38,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-11T09:13:02.000Z",
+      "statusDate": "2026-12-12T09:16:27.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-11T09:13:25.000Z",
+      "statusDate": "2026-12-12T09:16:27.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -76,7 +76,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-11T09:38:21.000Z",
+      "statusDate": "2026-12-12T09:39:00.000Z",
       "scrapedAt": "2026-12-08T06:00:01.000Z"
     },
     {
@@ -116,25 +116,6 @@
       "source": "jeep.com",
       "statusDate": "2026-12-11T09:15:34.000Z",
       "scrapedAt": "2026-12-02T09:58:11.000Z"
-    },
-    {
-      "id": "35c664dfd18e6b106e522f71c31a9894db646243144acac7dfc445edec5d3a50",
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "trim": "Elevation",
-      "year": 2026,
-      "offerType": "lease",
-      "monthly": null,
-      "term": null,
-      "dueAtSigning": 5649,
-      "mileageLimit": "20000",
-      "validThrough": "01/04/2027",
-      "title": "",
-      "programName": "",
-      "sourceUrl": "",
-      "source": "gmc.com",
-      "statusDate": "2026-12-11T00:08:22.000Z",
-      "scrapedAt": "2026-12-04T03:50:10.000Z"
     }
   ]
 }
