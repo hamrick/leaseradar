@@ -1,10 +1,10 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T04:36:38.608Z",
+  "updatedAt": "2026-12-13T21:51:27.776Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
-      "id": "71b8c5c634598072e837408fe8625048b647728a047f8c1bb00600cc5f1ece45",
+      "id": "fc85c9c8e0e252789623f8f048bec8eaed4829530393ad207c0c80d5ed69ac95",
       "make": "KIA",
       "model": "Telluride",
       "trim": "S",
@@ -19,8 +19,8 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-12-11T09:40:06.000Z",
-      "scrapedAt": "2026-11-04T23:41:09.000Z"
+      "statusDate": "2026-12-13T06:52:27.000Z",
+      "scrapedAt": "2026-12-12T09:40:28.000Z"
     },
     {
       "id": "bb9c753ce19a459565a67decbfdc0140d1872926897997ac9a2bb6c85aff01df",
@@ -38,7 +38,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-12T09:16:27.000Z",
+      "statusDate": "2026-12-13T08:24:06.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-12T09:16:27.000Z",
+      "statusDate": "2026-12-13T08:24:06.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -76,11 +76,11 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-12T09:39:00.000Z",
+      "statusDate": "2026-12-13T06:13:07.000Z",
       "scrapedAt": "2026-12-08T06:00:01.000Z"
     },
     {
-      "id": "95ea5ef2b019b29d6a7ae25567d31826b35f9f28f810b440cdbeb15d8ef2a903",
+      "id": "84399f9196d5c9534b42af08aa9f792521da0b18398ede280bbb51ce7ec2680a",
       "make": "Jeep",
       "model": "Grand Cherokee",
       "trim": "Limited",
@@ -95,11 +95,11 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-11T09:15:35.000Z",
-      "scrapedAt": "2026-12-10T08:49:27.000Z"
+      "statusDate": "2026-12-13T08:06:23.000Z",
+      "scrapedAt": "2026-12-12T09:20:40.000Z"
     },
     {
-      "id": "acb7d09940158e87e9ebb85720172116fc65ee260939541c5299f276996fae9b",
+      "id": "c4df2d345d3f6ccf5d32f51b62d65e094be95e5021e3f741d4304e5f6883f877",
       "make": "Jeep",
       "model": "Grand Cherokee",
       "trim": "Limited",
@@ -114,8 +114,8 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-11T09:15:34.000Z",
-      "scrapedAt": "2026-12-02T09:58:11.000Z"
+      "statusDate": "2026-12-13T08:06:24.000Z",
+      "scrapedAt": "2026-12-12T09:20:38.000Z"
     }
   ]
 }
