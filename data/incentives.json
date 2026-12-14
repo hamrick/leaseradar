@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-13T21:51:27.776Z",
+  "updatedAt": "2026-12-14T14:23:44.255Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -19,7 +19,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-12-13T06:52:27.000Z",
+      "statusDate": "2026-12-14T05:51:22.000Z",
       "scrapedAt": "2026-12-12T09:40:28.000Z"
     },
     {
@@ -38,7 +38,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-13T08:24:06.000Z",
+      "statusDate": "2026-12-14T05:57:56.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-13T08:24:06.000Z",
+      "statusDate": "2026-12-14T05:57:58.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -76,7 +76,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-13T06:13:07.000Z",
+      "statusDate": "2026-12-14T03:56:05.000Z",
       "scrapedAt": "2026-12-08T06:00:01.000Z"
     },
     {
