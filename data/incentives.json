@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-15T14:04:09.625Z",
+  "updatedAt": "2026-12-16T08:39:59.283Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -19,7 +19,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "kia.com",
-      "statusDate": "2026-12-15T05:51:39.000Z",
+      "statusDate": "2026-12-16T06:47:15.000Z",
       "scrapedAt": "2026-12-12T09:40:28.000Z"
     },
     {
@@ -38,7 +38,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-15T05:59:46.000Z",
+      "statusDate": "2026-12-16T06:58:38.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-15T05:59:45.000Z",
+      "statusDate": "2026-12-16T06:58:39.000Z",
       "scrapedAt": "2026-12-08T04:47:41.000Z"
     },
     {
@@ -76,11 +76,11 @@
       "programName": "",
       "sourceUrl": "",
       "source": "hyundaiusa.com",
-      "statusDate": "2026-12-15T03:48:22.000Z",
+      "statusDate": "2026-12-16T04:29:17.000Z",
       "scrapedAt": "2026-12-08T06:00:01.000Z"
     },
     {
-      "id": "cafbc81c0282ea9936de0f8da11543e3db4278f779fda6fcd1df5a12dfa9cecf",
+      "id": "68fc2adfd96f72f2f7d33bf808e05a5b7827fcdf8ec879806f6e597da2757212",
       "make": "Jeep",
       "model": "Grand Cherokee",
       "trim": "Limited",
@@ -95,11 +95,11 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-14T05:12:56.000Z",
-      "scrapedAt": "2026-12-14T05:12:55.000Z"
+      "statusDate": "2026-12-15T05:17:36.000Z",
+      "scrapedAt": "2026-12-15T05:17:35.000Z"
     },
     {
-      "id": "d27aa90e921a66d4396814c6dbcf0c33003fe01ff33d78305d9c50966dbbc3bd",
+      "id": "feef360c0625eadb225a6eb361f2f7657a1d062c1f392f2d902723fd80e897f4",
       "make": "Jeep",
       "model": "Grand Cherokee",
       "trim": "Limited",
@@ -114,8 +114,8 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-14T05:12:59.000Z",
-      "scrapedAt": "2026-12-14T05:12:55.000Z"
+      "statusDate": "2026-12-15T05:17:36.000Z",
+      "scrapedAt": "2026-12-15T05:17:35.000Z"
     }
   ]
 }
