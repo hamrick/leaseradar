@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-18T12:56:33.609Z",
+  "updatedAt": "2026-12-18T22:07:22.774Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -80,7 +80,7 @@
       "scrapedAt": "2026-12-08T06:00:01.000Z"
     },
     {
-      "id": "a157a03f24b96f53a975afcbac52631e1c1c92f83cc282683cc6f701b2ab7cec",
+      "id": "68fc2adfd96f72f2f7d33bf808e05a5b7827fcdf8ec879806f6e597da2757212",
       "make": "Jeep",
       "model": "Grand Cherokee",
       "trim": "Limited",
@@ -95,11 +95,11 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-17T07:43:29.000Z",
-      "scrapedAt": "2026-12-17T07:43:28.000Z"
+      "statusDate": "2026-12-18T07:47:32.000Z",
+      "scrapedAt": "2026-12-15T05:17:35.000Z"
     },
     {
-      "id": "f335e021140e2e6d3ffd7ce67182bdd1f30fa1a3cd0331ea67dd5434fef499a8",
+      "id": "feef360c0625eadb225a6eb361f2f7657a1d062c1f392f2d902723fd80e897f4",
       "make": "Jeep",
       "model": "Grand Cherokee",
       "trim": "Limited",
@@ -114,8 +114,8 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-17T07:43:29.000Z",
-      "scrapedAt": "2026-12-17T07:43:28.000Z"
+      "statusDate": "2026-12-18T07:47:32.000Z",
+      "scrapedAt": "2026-12-15T05:17:35.000Z"
     },
     {
       "id": "aac069231151bf1d7a7a4f9136ac520ecb2d56219adc8870f5fabe776bc934bb",
