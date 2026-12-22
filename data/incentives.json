@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-21T15:40:28.381Z",
+  "updatedAt": "2026-12-22T00:44:52.015Z",
   "source": "MarketCheck OEM incentives",
   "listings": [
     {
@@ -80,7 +80,7 @@
       "scrapedAt": "2026-12-08T06:00:01.000Z"
     },
     {
-      "id": "7a24352a325017c0dd7ddea8f0cd313a92b12af5711f46516016e67ad24fe9f7",
+      "id": "a157a03f24b96f53a975afcbac52631e1c1c92f83cc282683cc6f701b2ab7cec",
       "make": "Jeep",
       "model": "Grand Cherokee",
       "trim": "Limited",
@@ -95,11 +95,11 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-20T07:02:51.000Z",
-      "scrapedAt": "2026-12-20T07:02:50.000Z"
+      "statusDate": "2026-12-21T06:30:38.000Z",
+      "scrapedAt": "2026-12-21T06:30:38.000Z"
     },
     {
-      "id": "11a68bf4430454d385206b2795138f8d4f0f8359858513649df1e536cb354264",
+      "id": "f335e021140e2e6d3ffd7ce67182bdd1f30fa1a3cd0331ea67dd5434fef499a8",
       "make": "Jeep",
       "model": "Grand Cherokee",
       "trim": "Limited",
@@ -114,27 +114,8 @@
       "programName": "",
       "sourceUrl": "",
       "source": "jeep.com",
-      "statusDate": "2026-12-20T07:02:51.000Z",
-      "scrapedAt": "2026-12-20T07:02:50.000Z"
-    },
-    {
-      "id": "aac069231151bf1d7a7a4f9136ac520ecb2d56219adc8870f5fabe776bc934bb",
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "trim": "Elevation",
-      "year": 2027,
-      "offerType": "lease",
-      "monthly": null,
-      "term": null,
-      "dueAtSigning": 7259,
-      "mileageLimit": "20000",
-      "validThrough": "01/04/2027",
-      "title": "",
-      "programName": "",
-      "sourceUrl": "",
-      "source": "gmc.com",
-      "statusDate": "2026-12-20T00:19:26.000Z",
-      "scrapedAt": "2026-12-17T00:17:45.000Z"
+      "statusDate": "2026-12-21T06:30:38.000Z",
+      "scrapedAt": "2026-12-21T06:30:38.000Z"
     }
   ]
 }
